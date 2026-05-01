@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Packages | Nova Digital</title>
+    <link rel="stylesheet" href="css/global.css">
+    <style>
+        .pricing-section {
+            padding: 100px 5vw;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        .section-header p {
+            color: var(--text-muted);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .price-tag {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 20px 0;
+            color: var(--text-main);
+        }
+        .price-tag span {
+            font-size: 1rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+        .features {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+        .features li {
+            margin-bottom: 12px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+        }
+        .features li::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: var(--accent-blue);
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Nova Digital</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="pricing.html" class="active">Packages</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="pricing-section">
+        <div class="section-header">
+            <h2>Transparent Pricing. High ROI.</h2>
+            <p>Select a package that fits your business goals.</p>
+        </div>
+
+        <div class="grid">
+            
+            <!-- 2K Package -->
+            <div class="glass-card">
+                <h3>Starter</h3>
+                <div class="price-tag">₹2,000<span>/mo</span></div>
+                <ul class="features">
+                    <li>8 High-Quality Static Posts</li>
+                    <li>Basic Page Optimization</li>
+                    <li>Story Highlights Setup</li>
+                    <li>Monthly Analytics Report</li>
+                </ul>
+                <a href="tel:+919325462742" class="btn-primary" style="width: 100%; text-align: center;">Choose Starter</a>
+            </div>
+
+            <!-- 5K Package -->
+            <div class="glass-card" style="border-color: rgba(0, 229, 255, 0.3);">
+                <h3>Growth</h3>
+                <div class="price-tag">₹5,000<span>/mo</span></div>
+                <ul class="features">
+                    <li style="color: #fff;">15 Instagram/FB Posts</li>
+                    <li style="color: #fff;">2 High-Quality Reels</li>
+                    <li style="color: #fff;">Ads Running Assistance</li>
+                    <li>Caption Copywriting & Hashtags</li>
+                    <li>Comment Moderation</li>
+                </ul>
+                <a href="tel:+919623237594" class="btn-primary btn-accent" style="width: 100%; text-align: center;">Choose Growth</a>
+            </div>
+
+            <!-- 15K Package -->
+            <div class="glass-card">
+                <h3>Pro</h3>
+                <div class="price-tag">₹15,000<span>/mo</span></div>
+                <ul class="features">
+                    <li>20 Posts + 5 Reels</li>
+                    <li>Advanced Meta Ads Management</li>
+                    <li>Micro-Influencer Outreach</li>
+                    <li>Local SEO Setup (GMB)</li>
+                    <li>Weekly Strategy Calls</li>
+                </ul>
+                <a href="tel:+919325462742" class="btn-primary" style="width: 100%; text-align: center;">Choose Pro</a>
+            </div>
+
+            <!-- 25K Package -->
+            <div class="glass-card">
+                <h3>Elite</h3>
+                <div class="price-tag">₹25,000<span>/mo</span></div>
+                <ul class="features">
+                    <li>Daily Posting + 10 Reels</li>
+                    <li>Full Funnel Ad Campaigns</li>
+                    <li>Premium Influencer Marketing</li>
+                    <li>Website Conversion Optimization</li>
+                    <li>Dedicated Account Manager</li>
+                </ul>
+                <a href="tel:+919623237594" class="btn-primary" style="width: 100%; text-align: center;">Choose Elite</a>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

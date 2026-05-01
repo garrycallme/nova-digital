@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nova Digital Marketing</title>
+    <link rel="stylesheet" href="css/global.css">
+    <style>
+        .contact-section {
+            padding: 80px 5vw;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+        }
+
+        /* Contact Info Styling */
+        .contact-info-card {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .info-block h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--accent-blue);
+        }
+
+        .info-block p, .info-block a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            transition: color 0.3s ease;
+        }
+
+        .info-block a:hover {
+            color: var(--accent-purple);
+        }
+
+        /* Form Styling */
+        .contact-form {
+            padding: 40px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--surface-border);
+            border-radius: 8px;
+            color: var(--text-main);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-blue);
+            background: rgba(0, 229, 255, 0.05);
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .section-header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation matches the other pages -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Nova Digital</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="pricing.html">Packages</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
+    </nav>
+
+    <section class="contact-section">
+        <div class="section-header">
+            <h1>Let's Ignite Your Growth.</h1>
+            <p>Fill out the form below or reach out directly. We are ready to scale your business.</p>
+        </div>
+
+        <div class="contact-grid">
+            
+            <!-- Left Side: Contact Information -->
+            <div class="glass-card contact-info-card">
+                <div class="info-block">
+                    <h3>📍 Headquarters</h3>
+                    <p>Pune, Maharashtra<br>India</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>📞 Direct Lines</h3>
+                    <p>
+                        <a href="tel:+919325462742">+91 93254 62742</a><br>
+                        <a href="tel:+919623237594">+91 96232 37594</a>
+                    </p>
+                </div>
+
+                <div class="info-block">
+                    <h3>✉️ Email</h3>
+                    <p>
+                        <a href="mailto:hello@novadigitalpune.com">hello@novadigitalpune.com</a>
+                    </p>
+                </div>
+
+                <div class="info-block" style="margin-top: 20px;">
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">
+                        *Available for calls and WhatsApp messages Monday through Saturday, 10 AM to 7 PM.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Side: The Form -->
+            <div class="glass-card contact-form">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone / WhatsApp Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 00000 00000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Interested Service</label>
+                        <select id="service" name="service" class="form-control" style="background-color: var(--bg-dark);">
+                            <option value="starter">Starter Package (₹2,000)</option>
+                            <option value="growth">Growth Package (₹5,000)</option>
+                            <option value="pro">Pro Package (₹15,000)</option>
+                            <option value="elite">Elite Package (₹25,000)</option>
+                            <option value="custom">Custom Requirement</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Tell us about your business</label>
+                        <textarea id="message" name="message" class="form-control" placeholder="What does your business do and what are your main goals?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-accent" style="width: 100%; padding: 15px; font-size: 1.1rem;">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
