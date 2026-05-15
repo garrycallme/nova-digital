@@ -3,137 +3,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pricing Packages | Nova Digital</title>
-    <link rel="stylesheet" href="css/global.css">
-    <style>
-        .pricing-section {
-            padding: 100px 5vw;
+    <title>Contact Us | Nova Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: { colors: { slate: { 800: '#1e293b', 900: '#0f172a', 950: '#020617', } } }
+            }
         }
-        .section-header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-        .section-header h2 {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-        }
-        .section-header p {
-            color: var(--text-muted);
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
-        }
-        .price-tag {
-            font-size: 2.5rem;
-            font-weight: 700;
-            margin: 20px 0;
-            color: var(--text-main);
-        }
-        .price-tag span {
-            font-size: 1rem;
-            color: var(--text-muted);
-            font-weight: 400;
-        }
-        .features {
-            list-style: none;
-            margin-bottom: 40px;
-        }
-        .features li {
-            margin-bottom: 12px;
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            display: flex;
-            align-items: center;
-        }
-        .features li::before {
-            content: '';
-            display: inline-block;
-            width: 6px;
-            height: 6px;
-            background: var(--accent-blue);
-            border-radius: 50%;
-            margin-right: 12px;
-        }
-    </style>
+    </script>
 </head>
-<body>
+<body class="bg-slate-950 text-white font-sans selection:bg-cyan-500/30 min-h-screen flex flex-col">
 
-    <nav class="navbar">
-        <a href="index.html" class="logo">Nova Digital</a>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="pricing.html" class="active">Packages</a>
-            <a href="contact.html">Contact</a>
+    <nav class="p-6 border-b border-slate-900 flex justify-between items-center max-w-7xl mx-auto w-full">
+        <a href="index.html" class="text-2xl font-extrabold tracking-tight text-white">Nova<span class="text-cyan-500">.</span></a>
+        <div class="space-x-6 text-sm font-medium text-slate-400">
+            <a href="index.html" class="hover:text-cyan-400 transition-colors">Home</a>
+            <a href="pricing.html" class="hover:text-cyan-400 transition-colors">Pricing</a>
+            <a href="contact.html" class="text-cyan-400">Contact</a>
         </div>
     </nav>
 
-    <section class="pricing-section">
-        <div class="section-header">
-            <h2>Transparent Pricing. High ROI.</h2>
-            <p>Select a package that fits your business goals.</p>
-        </div>
-
-        <div class="grid">
+    <main class="flex-grow py-20 px-6 flex items-center justify-center">
+        <div class="max-w-4xl w-full grid md:grid-cols-2 gap-12 items-center">
             
-            <!-- 2K Package -->
-            <div class="glass-card">
-                <h3>Starter</h3>
-                <div class="price-tag">₹2,000<span>/mo</span></div>
-                <ul class="features">
-                    <li>8 High-Quality Static Posts</li>
-                    <li>Basic Page Optimization</li>
-                    <li>Story Highlights Setup</li>
-                    <li>Monthly Analytics Report</li>
-                </ul>
-                <a href="tel:+919325462742" class="btn-primary" style="width: 100%; text-align: center;">Choose Starter</a>
+            <div class="relative">
+                <div class="absolute -top-20 -left-20 w-64 h-64 bg-cyan-500/10 blur-[100px] rounded-full pointer-events-none"></div>
+                <span class="text-cyan-400 font-bold tracking-wider uppercase text-sm mb-4 block">Let's Build Together</span>
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">Ready to go <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Online?</span></h1>
+                <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                    Have questions about our packages or want a custom digital solution? Our team is ready to help you scale your business fast. Skip the long emails and chat directly with us.
+                </p>
+                
+                <div class="space-y-6">
+                    <a href="https://wa.me/919325462742?text=Hi,%20I%20have%20an%20inquiry%20about%20Nova%20Digital%20services!" target="_blank" class="flex items-center group cursor-pointer bg-slate-900/80 p-4 rounded-2xl border border-slate-800 hover:border-green-500/50 transition-all">
+                        <div class="w-12 h-12 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 group-hover:bg-green-500 group-hover:text-black transition-colors mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Chat on WhatsApp</p>
+                            <p class="text-sm text-slate-400">Instant Replies (Fastest)</p>
+                        </div>
+                    </a>
+
+                    <a href="tel:+919325462742" class="flex items-center group cursor-pointer bg-slate-900/80 p-4 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all">
+                        <div class="w-12 h-12 bg-cyan-500/10 rounded-xl flex items-center justify-center text-cyan-400 group-hover:bg-cyan-500 group-hover:text-black transition-colors mr-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-white">Call Us Directly</p>
+                            <p class="text-sm text-slate-400">+91 9325462742</p>
+                        </div>
+                    </a>
+                </div>
             </div>
 
-            <!-- 5K Package -->
-            <div class="glass-card" style="border-color: rgba(0, 229, 255, 0.3);">
-                <h3>Growth</h3>
-                <div class="price-tag">₹5,000<span>/mo</span></div>
-                <ul class="features">
-                    <li style="color: #fff;">15 Instagram/FB Posts</li>
-                    <li style="color: #fff;">2 High-Quality Reels</li>
-                    <li style="color: #fff;">Ads Running Assistance</li>
-                    <li>Caption Copywriting & Hashtags</li>
-                    <li>Comment Moderation</li>
-                </ul>
-                <a href="tel:+919623237594" class="btn-primary btn-accent" style="width: 100%; text-align: center;">Choose Growth</a>
-            </div>
-
-            <!-- 15K Package -->
-            <div class="glass-card">
-                <h3>Pro</h3>
-                <div class="price-tag">₹15,000<span>/mo</span></div>
-                <ul class="features">
-                    <li>20 Posts + 5 Reels</li>
-                    <li>Advanced Meta Ads Management</li>
-                    <li>Micro-Influencer Outreach</li>
-                    <li>Local SEO Setup (GMB)</li>
-                    <li>Weekly Strategy Calls</li>
-                </ul>
-                <a href="tel:+919325462742" class="btn-primary" style="width: 100%; text-align: center;">Choose Pro</a>
-            </div>
-
-            <!-- 25K Package -->
-            <div class="glass-card">
-                <h3>Elite</h3>
-                <div class="price-tag">₹25,000<span>/mo</span></div>
-                <ul class="features">
-                    <li>Daily Posting + 10 Reels</li>
-                    <li>Full Funnel Ad Campaigns</li>
-                    <li>Premium Influencer Marketing</li>
-                    <li>Website Conversion Optimization</li>
-                    <li>Dedicated Account Manager</li>
-                </ul>
-                <a href="tel:+919623237594" class="btn-primary" style="width: 100%; text-align: center;">Choose Elite</a>
+            <div class="bg-slate-900 border border-slate-800 rounded-[2rem] p-8 shadow-2xl relative">
+                <h3 class="text-2xl font-bold mb-6">Send a Quick Message</h3>
+                <form onsubmit="event.preventDefault(); window.open('https://wa.me/919325462742?text=Hi,%20I%20am%20reaching%20out%20from%20your%20website%20contact%20form.', '_blank');" class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-2">Your Name</label>
+                        <input type="text" placeholder="John Doe" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-colors" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-2">Business Type</label>
+                        <input type="text" placeholder="e.g. Gym, Bakery, Consulting" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-colors">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-slate-400 mb-2">How can we help?</label>
+                        <textarea rows="3" placeholder="I need a website for my new shop..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-colors resize-none" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold py-4 rounded-xl hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] transition-all">
+                        Send via WhatsApp
+                    </button>
+                </form>
             </div>
 
         </div>
-    </section>
+    </main>
 
+    <footer class="py-8 text-center border-t border-slate-900 text-slate-500 text-sm">
+        © 2026 Nova Digital. Empowering Businesses.
+    </footer>
 </body>
 </html>
